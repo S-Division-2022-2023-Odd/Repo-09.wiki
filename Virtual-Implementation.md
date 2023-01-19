@@ -4,5 +4,5 @@ Circuit Diagram-:
  
 Float Chart-:
 
-<img width="198" alt="image" src="https://user-images.githubusercontent.com/120090667/213530372-ee02f62e-e5c3-4abb-aa4b-8ac0378e0685.png">
+![flow chart (1)](https://user-images.githubusercontent.com/120090667/213531256-0ba2eab9-b3d4-46a6-a5e8-b83132c8c8e7.jpg)
 
