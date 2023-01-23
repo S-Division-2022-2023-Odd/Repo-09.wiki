@@ -1,14 +1,17 @@
-MOTOR SIZING.
+MOTOR SIZING...
 Density=0.92
 Radius=5cm
 Height=10cm
+
 VOLUME=3.14*R^2*H
       =3.14*5*5*10
 Volume=785.5cm^3
+
 MASS=Density*Volume
     =0.92*785.5
     =722.66g
 Mass=0.72266kg
+
 FORCE=MASS*ACCELERATION DUE TO GRAVITY
      =0.72266*9.8
 Force=7.08148N
