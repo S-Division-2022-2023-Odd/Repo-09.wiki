@@ -1,4 +1,6 @@
 **MOTOR SIZING...**
+
+
 Density=0.92
 Radius=5cm
 Height=10cm
@@ -21,6 +23,8 @@ Here we are using only one dc motor
 Hence required dc motor is 30rpm.
 
 **BATTERY SIZING...**
+
+
 ADAPTER
 FOR ONE DC MOTOR
 300*1.2=360mA which is nearly 0.5A adaptor is used
