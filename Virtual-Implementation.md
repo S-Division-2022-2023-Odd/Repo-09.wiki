@@ -5,5 +5,4 @@ Circuit Diagram-:
  
  FLOW CHART
 
-![image](https://user-images.githubusercontent.com/120097420/213616246-f03be3ba-da47-45d5-8c83-bf0fa68028df.png)
 
