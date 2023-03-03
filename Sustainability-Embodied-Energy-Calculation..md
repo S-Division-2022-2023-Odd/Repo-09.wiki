@@ -7,5 +7,5 @@
 |NYLON ROD|0.19|0.012|0.1|0.000228|0.2622|2|0.000456|0.5244|-|148|77.6112|
 |NYLON SLEVIE PIPE|0.1|0.006|0.005|0.000003|0.00348|1|0.000003|0.00348|-|150|0.522|
 
-**TOTAL EMBODIED ENERGY IS EQUAL TO 1376.9196**
+**TOTAL EMBODIED ENERGY IS EQUAL TO 1376.9196MJ/KG**
                                                                                                            
