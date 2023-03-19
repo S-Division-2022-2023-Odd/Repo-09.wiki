@@ -1,4 +1,4 @@
-**MOTOR SIZING...**
+**MOTOR SIZING**
 
 
 Density=0.92
@@ -34,4 +34,5 @@ Hence required dc motor is 30rpm.
 ADAPTER
 FOR ONE DC MOTOR
 300*1.2=360mA which is nearly 0.5A adaptor is used
+
 HENCE REQUIRED ADAPTOR USED FOR OUR COURSE PROJECT IS 0.5A ADAPTOR.
